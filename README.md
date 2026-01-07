@@ -42,9 +42,9 @@ robot-framework-api-tests/
 
 ## Pré-requisitos
 
--Python 3.10 ou superior
--pip
--Ambiente virtual Python (recomendado)
+- Python 3.10 ou superior
+- pip
+- Ambiente virtual Python (recomendado)
 
 ## Instalação
 
