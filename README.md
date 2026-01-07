@@ -38,6 +38,7 @@ robot-framework-api-tests/
 ├── reports/
 ├── requirements.txt
 └── README.md
+```
 
 ## Pré-requisitos
 
@@ -51,9 +52,12 @@ robot-framework-api-tests/
 python -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
+```
 
 ## Execução dos Testes
+```text
 robot -d reports tests/
+```
 
 ## Resultados
 
